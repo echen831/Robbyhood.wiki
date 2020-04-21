@@ -8,7 +8,7 @@
 | email           | String      |not null, indexed, unique|
 | address         | String      |not null             |
 | phone number    | String      |not null             |
-| account number  | String.     |not null             |
+| account number  | String      |not null             |
 | pattern day trade protection  | Boolean | not null, default false|   
 | password digest | String      |not null             |
 | session token   | String      |not null, indexed, unique|
