@@ -9,7 +9,7 @@
 | address         | String      |not null             |
 | phone_number    | String      |not null             |
 | account_number  | String      |not null             |
-| employment      | String      |                     |
+| employment      | String      |not null             |
 | marital_status  | String      |                     |
 | dependents      | String      |                     |
 | pattern_day_trade_protection  | Boolean | not null, default false|   
