@@ -15,6 +15,9 @@
 * indexed on `session_token`, unique true
 
 ### `personal information`
+
+| Column          | Data Type   | Details             |
+| :---            |    :----:   |                 ---:|
 | user_id         | Integer     |not null, foreign key|
 | first_name      | String      |not null             |
 | last_name       | String      |not null             |
