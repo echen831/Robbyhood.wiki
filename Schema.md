@@ -86,13 +86,26 @@
 | `user_id`         | integer     |not null, foreign_key|
 | `name`            | string      |not null, unique     |
 | `symbol`          | string      |not null             |
-| `shares`          | integer     |not null             |
 | `price`           | integer     |not null             |
 | `average_cost`    | integer     |not null             |
-| `total_return`    | integer     |not null             |
-| `equity`          | integer     |not null             |
 | `created_at`      | datetime    |not null             |
 | `updated_at`      | datetime    |not null             |
 
 * `user_id` references `users`
 * indexed on `user_id`
+
+### `shares`
+
+| Column            | Data Type   | Details             |
+| :---              |    :----:   |                 ---:|
+| `id`              | integer     |not null, indexed    |
+| `user_id`         | integer     |not null, foreign_key|
+| `stock_id`        | integer     |not null, foreign_key|
+| `shares`          | integer     |not null, indexed    |
+| `created_at`      | datetime    |not null             |
+| `updated_at`      | datetime    |not null             |
+
+
+* `user_id` references `users`
+* `stock_id` references 'stocks'
+* indexed on `[:stock_id,:user_id], unique: true`
