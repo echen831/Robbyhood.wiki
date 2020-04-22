@@ -1,4 +1,4 @@
-{
+`{
     entities: {
         account: {
             1: {
@@ -53,4 +53,4 @@
     ui: {},
     errors: {},
     session: {}
-}
+}`
