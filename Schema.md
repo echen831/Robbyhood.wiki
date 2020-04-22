@@ -27,14 +27,14 @@
 | `employment`      | string      |not null             |
 | `marital_status`  | string      |                     |
 | `dependents`      | integer     |                     |
-| `liquid`          | string      |                     |
-| `net_worth`       | string      |                     |
-| `yearly_income`   | string      |                     |
-| `goal`            | string      |                     |
-| `timeline`        | string      |                     |
-| `experience`      | string      |                     |
-| `risk_tolerance`  | string      |                     |
-| `liquidity`       | string      |                     |
+| `liquid`          | string      |not null             |
+| `net_worth`       | string      |not null             |
+| `yearly_income`   | string      |not null             |
+| `goal`            | string      |not null             |
+| `timeline`        | string      |not null             |
+| `experience`      | string      |not null             |
+| `risk_tolerance`  | string      |not null             |
+| `liquidity`       | string      |not null             |
 | `created_at`      | datetime    |not null             |
 | `updated_at`      | datetime    |not null             |
 
