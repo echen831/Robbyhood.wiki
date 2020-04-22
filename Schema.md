@@ -58,27 +58,6 @@
 * `user_id` references `users`
 * indexed on `user_id`
 
-
-
-
-### `trusted_contact_person`
-
-| Column            | Data Type   | Details             |
-| :---              |    :----:   |                 ---:|
-| `id`              | integer     |not null, indexed    |
-| `user_id`         | integer     |not null, foreign_key|
-| `first_name`      | string      |not null             |
-| `last_name`       | string      |not null             |
-| `email`           | string      |not null             |
-| `phone_number`    | string      |not null             |
-| `created_at`      | datetime    |not null             |
-| `updated_at`      | datetime    |not null             |
-
-* `user_id` references `users`
-* indexed on `user_id`
-
-
-
 ### `stocks`
 
 | Column            | Data Type   | Details             |
