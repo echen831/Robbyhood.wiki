@@ -20,7 +20,6 @@
         },
         investment_profile: {},
         bank: {},
-        trusted_contact_person: {},
         stocks: {
             1: {
                 id: 1,
