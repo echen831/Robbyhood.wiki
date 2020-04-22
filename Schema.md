@@ -19,7 +19,7 @@
 * indexed on `email`, unique true
 * indexed on `session_token`, unique true
 
-### `investment profile`
+### `investment_profile`
 
 | Column            | Data Type   | Details             |
 | :---              |    :----:   |                 ---:|
