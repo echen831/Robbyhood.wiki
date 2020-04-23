@@ -1,4 +1,4 @@
-### `account`
+### `users
 
 | Column            | Data Type   | Details             |
 | :---              |    :----:   |                 ---:|
