@@ -5,8 +5,8 @@
 ## API Endpoints
 
 ### `user`
-* `GET / api/users/:id` - Get information about current user
-* `POST / api/users` - Create a new user
+* `GET / api/users/:id` - get information about current user
+* `POST / api/users` - create a new user
 
 ### `session`
 * `POST / api/session` - login
