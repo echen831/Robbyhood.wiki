@@ -89,3 +89,17 @@
 * `user_id` references `users`
 * `stock_id` references `stocks`
 * indexed on `[:stock_id,:user_id], unique: true`
+
+### `watchlist`
+
+| Column            | Data Type   | Details             |
+| :---              |    :----:   |                 ---:|
+| `id`              | integer     |not null, indexed    |
+| `user_id`         | integer     |not null, foreign_key|
+| `stock_id`        | integer     |not null, foreign_key|
+| `created_at`      | datetime    |not null             |
+| `updated_at`      | datetime    |not null             |
+
+* `user_id` references `users`
+* `stock_id` references `stocks`
+* indexed on `[:stock_id,:user_id], unique: true`
