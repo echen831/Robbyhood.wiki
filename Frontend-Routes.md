@@ -13,5 +13,5 @@ Our components are organized as follows:
 - `/signup`
    - `SessionForm`
 - `/users/:userId`
-   - ProfileComponent
-   - StocksIndex
+   - `ProfileComponent`
+   - `StocksIndex`
