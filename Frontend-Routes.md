@@ -7,7 +7,11 @@ Our components are organized as follows:
      - (main component goes here)
 
 - `/`
-- `/login`
+   - `HomePage`
+- `/signin`
    - `SessionForm`
 - `/signup`
    - `SessionForm`
+- `/users/:userId`
+   - ProfileComponent
+   - StocksIndex
