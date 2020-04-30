@@ -15,3 +15,8 @@
 ### `stocks`
 * `GET / api/stocks` - get information of all relevant stocks
 * `GET / api/stocks/:id` - get information of one particular stock
+
+### `watchlist`
+* `GET / api/watchlists/` - get user's watchlist
+* `POST / api/watchlists` - add an item onto user's watchlist
+* `DELETE / api/watchlists/:id` - remove an item on user's watchlist 
