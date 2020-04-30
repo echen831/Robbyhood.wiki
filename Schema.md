@@ -53,7 +53,8 @@
 
 * `user_id` references `users`
 * `stock_id` references `stocks`
-* indexed on `[:stock_id,:user_id], unique: true`
+* indexed on `[:stock_id,:user_id]`
+* indexed on `stock_id`
 
 ### `watchlist`
 
