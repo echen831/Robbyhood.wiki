@@ -13,89 +13,42 @@
 * indexed on `email`, unique true
 * indexed on `session_token`, unique true
 
-### `personal_information`
-
-| Column            | Data Type   | Details             |
-| :---              |    :----:   |                 ---:|
-| `id`              | integer     |not null, primary key|
-| `user_id`         | integer     |not null, foreign_key|
-| `first_name`      | string      |not null             |
-| `last_name`       | string      |not null             |
-| `address`         | string      |not null             |
-| `phone_number`    | string      |not null             |
-| `account_number`  | string      |not null             |
-| `pattern_day_trade_protection`  | boolean | not null, default false| 
-| `created_at`      | datetime    |not null             |
-| `updated_at`      | datetime    |not null             |
-
-* `user_id` references `users`
-* indexed on `user_id`
-
-### `investment_profile`
-
-| Column            | Data Type   | Details             |
-| :---              |    :----:   |                 ---:|
-| `user_id`         | integer     |not null, foreign_key|
-| `employment`      | string      |not null             |
-| `marital_status`  | string      |                     |
-| `dependents`      | integer     |                     |
-| `liquid`          | string      |not null             |
-| `net_worth`       | string      |not null             |
-| `yearly_income`   | string      |not null             |
-| `goal`            | string      |not null             |
-| `timeline`        | string      |not null             |
-| `experience`      | string      |not null             |
-| `risk_tolerance`  | string      |not null             |
-| `liquidity`       | string      |not null             |
-| `created_at`      | datetime    |not null             |
-| `updated_at`      | datetime    |not null             |
-
-* `user_id` references `users`
-* indexed on `user_id`
-
-
-### `bank`
-
-| Column            | Data Type   | Details             |
-| :---              |    :----:   |                 ---:|
-| `id`              | integer     |not null, indexed    |
-| `user_id`         | integer     |not null, foreign_key|
-| `account_type`    | string      |not null             |
-| `router_number`   | string      |not null             |
-| `account_number`  | string      |not null             |
-| `created_at`      | datetime    |not null             |
-| `updated_at`      | datetime    |not null             |
-
-* `user_id` references `users`
-* indexed on `user_id`
 
 ### `stocks`
 
 | Column            | Data Type   | Details             |
 | :---              |    :----:   |                 ---:|
 | `id`              | integer     |not null, indexed    |
-| `user_id`         | integer     |not null, foreign_key|
+| `exchange_id`     | string      |not null, foreign key|
 | `name`            | string      |not null, unique     |
 | `symbol`          | string      |not null             |
-| `price`           | integer     |not null             |
-| `average_cost`    | integer     |not null             |
 | `created_at`      | datetime    |not null             |
 | `updated_at`      | datetime    |not null             |
 
-* `user_id` references `users`
-* indexed on `user_id`
+* `exchange_id` references `exchanges`
+* indexed on `exchange_id`
 
-### `shares`
+### `exchanges`
+
+| Column            | Data Type   | Details             |
+| :---              |    :----:   |                 ---:|
+| `id`              | integer     |not null, indexed    |
+| `name`            | string      |not null, unique     |
+| `created_at`      | datetime    |not null             |
+| `updated_at`      | datetime    |not null             |
+
+
+### `transactions`
 
 | Column            | Data Type   | Details             |
 | :---              |    :----:   |                 ---:|
 | `id`              | integer     |not null, indexed    |
 | `user_id`         | integer     |not null, foreign_key|
 | `stock_id`        | integer     |not null, foreign_key|
-| `shares`          | integer     |not null             |
+| `num_shares`      | float       |not null             |
+| `transaction_type`| string      |not null             |
 | `created_at`      | datetime    |not null             |
 | `updated_at`      | datetime    |not null             |
-
 
 * `user_id` references `users`
 * `stock_id` references `stocks`
