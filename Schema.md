@@ -19,7 +19,7 @@
 | Column            | Data Type   | Details             |
 | :---              |    :----:   |                 ---:|
 | `id`              | integer     |not null, indexed    |
-| `exchange_id`     | string      |not null, foreign key|
+| `exchange_id`     | integer      |not null, foreign key|
 | `name`            | string      |not null, unique     |
 | `symbol`          | string      |not null             |
 | `created_at`      | datetime    |not null             |
